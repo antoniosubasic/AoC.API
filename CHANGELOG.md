@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.0.4](https://github.com/antoniosubasic/AoC.API/compare/v4.0.3...v4.0.4) (2026-12-01)
+
+
+### Documentation
+
+* drop design notes and 3.x migration guide from the readme ([66999cc](https://github.com/antoniosubasic/AoC.API/commit/66999cc3c6fcbc5d0072dda5c36e579ce62cd29d))
+* drop design notes and 3.x migration guide from the readme ([6ed7415](https://github.com/antoniosubasic/AoC.API/commit/6ed7415b413a043a9381128eecf9578475eef492))
+
 ## [4.0.3](https://github.com/antoniosubasic/AoC.API/compare/v4.0.2...v4.0.3) (2026-11-30)
 
 
